@@ -69,5 +69,23 @@
     "source_type": "team schedule",
     "time_precision": "exact",
     "verified_at": "2026-11-18T16:05:50+00:00"
+  },
+  {
+    "id": "nstlga-19fe520ad046f2a16f-final",
+    "team_a": "Without a Roof",
+    "team_b": "Marsborne",
+    "tournament": "NSTLGA Black Pearl Cup",
+    "organizer": "NSTLGA",
+    "organizer_id": "nstlga",
+    "status": "completed",
+    "start_time": null,
+    "score_a": 2,
+    "score_b": 1,
+    "format": "Grand final",
+    "source_url": "https://www.nstlga.gg/events/black-pearl-cup",
+    "source_type": "organizer",
+    "time_precision": "unpublished",
+    "event_end_date": "2026-12-18",
+    "verified_at": "2026-12-22T10:12:27+00:00"
   }
 ]
